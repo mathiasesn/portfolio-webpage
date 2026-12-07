@@ -41,7 +41,7 @@ home_execute_js: | # Javascript to execute when accessing the homepage
 # Configuration
 theme:
   name: material
-  custom_dir: src
+  custom_dir: overrides
   features:
     - announce.dismiss
     # - content.action.edit
