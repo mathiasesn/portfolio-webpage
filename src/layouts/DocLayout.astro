@@ -11,7 +11,7 @@ interface Props {
 const { frontmatter } = Astro.props;
 ---
 
-<Base title={frontmatter.title} description={frontmatter.description}>
+<Base title={`${frontmatter.title} — Mathias Nielsen`} description={frontmatter.description}>
   <article class="prose">
     <slot />
   </article>

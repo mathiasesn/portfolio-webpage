@@ -152,6 +152,9 @@ a:hover {
 
 .site-nav a[aria-current="page"] {
   color: var(--accent);
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.35em;
 }
 
 /* Hero */

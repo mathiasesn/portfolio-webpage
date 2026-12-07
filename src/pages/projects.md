@@ -32,7 +32,7 @@ Find all my projects on [github.com/mathiasesn](https://github.com/mathiasesn).
 
 --- 
 
-## Annual Review Assistant (Årsopgoerelses Assistent)
+<h2 id="annual-review-assistant-arsopgoerelses-assistent">Annual Review Assistant (Årsopgoerelses Assistent)</h2>
 
 * **[huggingface.co/spaces/mathiasn1/aarsopgoerelses_assistent](https://huggingface.co/spaces/mathiasn1/aarsopgoerelses_assistent)**
 * Chatbot for assisting with annual reviews in Danish.

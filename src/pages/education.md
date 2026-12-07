@@ -6,7 +6,7 @@ description: Robotics engineering degrees and thesis projects at the University 
 
 # Education
 
-## M.Sc. in Engineering - Robot Systems (Advanced Robotics Technology)
+<h2 id="msc-in-engineering-robot-systems-advanced-robotics-technology">M.Sc. in Engineering - Robot Systems (Advanced Robotics Technology)</h2>
 
 **University of Southern Denmark, Odense, Denmark**
 
@@ -17,7 +17,7 @@ description: Robotics engineering degrees and thesis projects at the University 
 
 --- 
 
-## Master Thesis - Generating 2D Data for Pose Estimation of Rigid Objects with Neural Networks
+<h2 id="master-thesis-generating-2d-data-for-pose-estimation-of-rigid-objects-with-neural-networks">Master Thesis - Generating 2D Data for Pose Estimation of Rigid Objects with Neural Networks</h2>
 
 **[Scape Technology A/S](https://www.scapetechnologies.com/)**
 
@@ -27,7 +27,7 @@ description: Robotics engineering degrees and thesis projects at the University 
 
 --- 
 
-## B.Sc. in Engineering - Robot Systems
+<h2 id="bsc-in-engineering-robot-systems">B.Sc. in Engineering - Robot Systems</h2>
 
 **University of Southern Denmark, SDU**
 
@@ -37,7 +37,7 @@ description: Robotics engineering degrees and thesis projects at the University 
 
 --- 
 
-## Bachelor Thesis - Neural Networks for Object Classification and Localization of Consumables in a Robotic Picking Application
+<h2 id="bachelor-thesis-neural-networks-for-object-classification-and-localization-of-consumables-in-a-robotic-picking-application">Bachelor Thesis - Neural Networks for Object Classification and Localization of Consumables in a Robotic Picking Application</h2>
 
 **[Qumec Production Aps](https://www.qumec.com/)**
 
