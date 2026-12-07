@@ -5,6 +5,10 @@
 build
 site
 
+# Node / Astro
+node_modules/
+.astro/
+
 ### Python ###
 # Byte-compiled / optimized / DLL files
 __pycache__/
@@ -209,3 +213,5 @@ pip-selfcheck.json
 .ionide
 
 # End of https://www.toptal.com/developers/gitignore/api/python,virtualenv,visualstudiocode
+# The Python virtualenv template above ignores [Ss]cripts; keep this project's build scripts
+!/scripts/

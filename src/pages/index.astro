@@ -1,0 +1,114 @@
+---
+import Base from '../layouts/Base.astro';
+
+const base = `${import.meta.env.BASE_URL.replace(/\/+$/, '')}/`;
+const href = (path: string) => `${base}${path}`;
+
+const work = [
+  {
+    title: 'Trends',
+    href: 'https://trends.mediacatch.io/',
+    meta: 'Lead developer · MediaCatch',
+    description:
+      'Social-media trend analysis that combines speech-to-text transcription and optical character recognition to extract insight from audio and on-screen content.',
+  },
+  {
+    title: 'nutserisoq.gl',
+    href: 'https://nutserisoq.gl/da/about',
+    meta: 'Lead developer',
+    description:
+      'AI translation platform bridging Danish and Kalaallisut, supporting Greenlandic cultural communication.',
+  },
+  {
+    title: 'FacilityCobot',
+    href: 'https://www.sdu.dk/en/forskning/sdurobotics/researchprojects/facilitycobot',
+    meta: 'Robotics/Vision Engineer · Enabled Robotics',
+    description: 'Clearing and wiping tables in a cafeteria with a robot.',
+  },
+  {
+    title: 'repo-context',
+    href: 'https://github.com/mathiasesn/repo-context',
+    meta: 'Python package',
+    description: 'Converts Git repositories into an LLM-friendly context format.',
+  },
+];
+
+const routes = [
+  {
+    label: 'Experience',
+    path: 'experience/',
+    description: 'Machine learning and robotics roles, most recently at MediaCatch.',
+  },
+  {
+    label: 'Education',
+    path: 'education/',
+    description:
+      'Robotics engineering degrees and thesis projects at the University of Southern Denmark.',
+  },
+  {
+    label: 'Projects',
+    path: 'projects/',
+    description: 'Projects on repository context, subtitles and robot navigation.',
+  },
+];
+---
+
+<Base
+  title="Mathias Nielsen — Senior Machine Learning Engineer"
+  description="Portfolio of Mathias Nielsen, a Senior Machine Learning Engineer working on video analysis, speech and vision."
+>
+  <section class="hero">
+    <h1>Mathias Nielsen</h1>
+    <p class="role">
+      Senior Machine Learning Engineer · Video analysis, speech and vision
+    </p>
+    <p class="lede">
+      I work on machine learning for video: speech-to-text, optical character
+      recognition and language models applied to what is said and shown. My
+      background is in robotics and computer vision, and I have led translation
+      and social-media analysis projects at MediaCatch.
+    </p>
+    <p class="hero-meta">
+      <span class="meta-label">Currently</span>
+      Senior Machine Learning Engineer at <a href="https://mediacatch.io/">MediaCatch</a>
+      since October 2022. Previously Robotics/Vision Engineer at
+      <a href="https://www.enabled-robotics.com/">Enabled Robotics</a>.
+    </p>
+  </section>
+
+  <section class="section" aria-labelledby="work-heading">
+    <h2 class="section-label" id="work-heading">Selected work</h2>
+    <ul class="work-list">
+      {
+        work.map((item) => (
+          <li class="work-item">
+            <div>
+              <h3 class="work-title">
+                <a href={item.href}>{item.title}</a>
+              </h3>
+              <p class="work-meta">{item.meta}</p>
+            </div>
+            <p class="work-desc">{item.description}</p>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+
+  <section class="section" aria-labelledby="routes-heading">
+    <h2 class="section-label" id="routes-heading">Explore</h2>
+    <div class="route-grid">
+      {
+        routes.map((route) => (
+          <a class="route" href={href(route.path)}>
+            <span class="route-name">{route.label}</span>
+            <span class="route-arrow" aria-hidden="true">
+              →
+            </span>
+            <span class="route-desc">{route.description}</span>
+          </a>
+        ))
+      }
+    </div>
+  </section>
+</Base>
