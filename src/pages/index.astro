@@ -1,9 +1,6 @@
 ---
 import Base from '../layouts/Base.astro';
 
-const base = `${import.meta.env.BASE_URL.replace(/\/+$/, '')}/`;
-const href = (path: string) => `${base}${path}`;
-
 const work = [
   {
     title: 'Trends',
@@ -100,7 +97,7 @@ const routes = [
     <div class="route-grid">
       {
         routes.map((route) => (
-          <a class="route" href={href(route.path)}>
+          <a class="route" href={`${import.meta.env.BASE_URL}${route.path}`}>
             <span class="route-name">{route.label}</span>
             <span class="route-arrow" aria-hidden="true">
               →

@@ -27,15 +27,11 @@ for (const page of PAGES) {
   }
 }
 
-const htmlFiles = [];
-const walk = (dir) => {
-  for (const entry of readdirSync(dir, { withFileTypes: true })) {
-    const path = join(dir, entry.name);
-    if (entry.isDirectory()) walk(path);
-    else if (entry.name.endsWith('.html')) htmlFiles.push(path);
-  }
-};
-if (existsSync('dist')) walk('dist');
+const htmlFiles = existsSync('dist')
+  ? readdirSync('dist', { recursive: true })
+      .filter((name) => name.endsWith('.html'))
+      .map((name) => join('dist', name))
+  : [];
 
 const target = (pathname) => {
   const rest = pathname.slice(BASE.length);

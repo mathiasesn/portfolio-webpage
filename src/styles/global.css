@@ -48,7 +48,9 @@ h3 {
   text-wrap: balance;
 }
 
-ul {
+.site-nav ul,
+.work-list,
+.footer-links {
   margin: 0;
   padding: 0;
   list-style: none;
@@ -357,14 +359,8 @@ a:hover {
   font-size: clamp(1.35rem, 2.6vw, 1.6rem);
 }
 
-.prose h3 {
-  margin-top: 2em;
-  font-size: 1.15rem;
-}
-
 .prose p,
-.prose ul,
-.prose ol {
+.prose ul {
   margin-top: 1em;
 }
 
@@ -373,18 +369,7 @@ a:hover {
   list-style: disc;
 }
 
-.prose ol {
-  padding-left: 1.5em;
-  list-style: decimal;
-}
-
-.prose li + li,
-.prose li > ul,
-.prose li > ol {
-  margin-top: 0.4em;
-}
-
-.prose li p {
+.prose li + li {
   margin-top: 0.4em;
 }
 
@@ -436,7 +421,7 @@ a:hover {
   text-underline-offset: 0.18em;
 }
 
-@media (max-width: 39.999rem) {
+@media (width < 40rem) {
   :root {
     --gutter: 1rem;
   }
