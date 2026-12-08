@@ -446,7 +446,7 @@ a:hover {
 }
 
 /* Small screens */
-@media (max-width: 40rem) {
+@media (max-width: 39.999rem) {
   :root {
     --gutter: 1rem;
   }

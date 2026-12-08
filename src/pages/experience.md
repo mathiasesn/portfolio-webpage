@@ -32,7 +32,7 @@ description: Machine learning and robotics roles, most recently as Senior Machin
 * Ensuring code quality standards through rigorous code review and implementation of best practices.
 * Developed and executed comprehensive test plans to ensure the delivery of high-quality, robust software applications.
 * Technologies used: C++, ROS, OpenCV, Python, PyTorch, Docker, and Git.
-* Developer on FacilityCobot a project about clearing and wiping tables in a cafeteria with a robot. [FacilityCobot](https://www.sdu.dk/en/forskning/sdurobotics/researchprojects/facilitycobot)
+* Developer on FacilityCobot a project about clearing and wiping tables in a cafeteria with a robot. [FacilityCobot](https://portal.findresearcher.sdu.dk/en/projects/facilitycobot)
 
 --- 
 
