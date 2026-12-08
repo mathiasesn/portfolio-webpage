@@ -5,7 +5,6 @@
 build
 site
 
-# Node / Astro
 node_modules/
 .astro/
 
